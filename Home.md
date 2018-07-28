@@ -51,6 +51,10 @@ _:heavy_check_mark: = Complete, :white_check_mark: = Must be re-written, Blank =
    - Performance Considerations :heavy_check_mark: 
    - Standalone Player :white_check_mark: 
    - Release Procedure
+- About this Manual :heavy_check_mark: 
+   - Introduction to the UPBGE Manual :heavy_check_mark: 
+   - License :heavy_check_mark: 
+   - What’s New :heavy_check_mark:
 
 **API REFERENCE**
 - UPBGE Modules (bge) :heavy_check_mark: 
