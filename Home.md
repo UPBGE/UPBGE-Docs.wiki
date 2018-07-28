@@ -1,4 +1,9 @@
-# Proposed structure
+Rework of Manual Tree Structure
+======================
+
+The document's structure on official Blender manual is somewhat messy, with no contexts or sub themes, along with some pages that don't belong in there. My proposal is to make a context based manual:
+
+_:heavy_check_mark: = Complete, :white_check_mark: = Must be re-written, Blank = Not started_
 
 **MANUAL**
 - Introduction :white_check_mark: 
